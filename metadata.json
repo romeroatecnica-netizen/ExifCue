@@ -1,0 +1,6 @@
+{
+  "name": "ExifCue — Client-Side EXIF Metadata Viewer & Privacy Photo Cleaner",
+  "description": "100% client-side EXIF, GPS, IPTC, and XMP metadata viewer and batch photo privacy cleaner for JPG, PNG, and WebP. Zero-Upload browser memory processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
